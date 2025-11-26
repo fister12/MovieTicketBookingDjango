@@ -5,10 +5,14 @@ from .views import (
     MovieShowsView,
     BookShowView,
     MyBookingsView,
-    CancelBookingView
+    CancelBookingView,
+    index
 )
 
 urlpatterns = [
+    # Frontend
+    path('', index, name='index'),
+    
     # Authentication
     path('signup/', UserRegistrationView.as_view(), name='signup'),
     
